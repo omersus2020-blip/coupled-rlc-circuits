@@ -1,10 +1,11 @@
+#Update: checking the git workflow...
 import numpy as np
 import matplotlib
 matplotlib.use('TkAgg')
 import matplotlib.pyplot as plt
 
 # ---------------------------------------------------------
-# Circuit Parameters (Constants)
+# Circuit Parameters (Constants - measured)
 # ---------------------------------------------------------
 # Resistors [Ohms]
 R_1, R_2, R_3 = 999.4, 985.8, 974.3
