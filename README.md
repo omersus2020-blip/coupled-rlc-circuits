@@ -35,5 +35,3 @@ This project bridges the gap between theoretical physics and data science by:
 ## How to Run
 Ensure you have the `sample_data` directory containing the raw `.csv` oscilloscope files. 
 Run any of the Python scripts independently to view the corresponding analysis and plotted figures.
-
-* Note: This line was added from a separate branch to practice merging.
