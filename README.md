@@ -8,7 +8,7 @@ The system consists of three RLC oscillating circuits coupled together via capac
 This project bridges the gap between theoretical physics and data science by:
 * Solving the system's characteristic matrices to find exact eigenvalues and eigenvectors.
 * Simulating the time-domain behavior using non-linear ODE solvers.
-* Processing raw oscilloscope data using machine learning optimization techniques (Grid Search) to isolate physical resonance modes.
+* Processing raw oscilloscope data using grid search optimization to isolate the physical resonance modes.
 
 ## File Architecture
 
